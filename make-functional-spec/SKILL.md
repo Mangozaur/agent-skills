@@ -31,6 +31,8 @@ Ask the user for any missing information rather than inventing it. Typical gaps:
 - Consistency/transaction requirements between modules
 - Preferred diagram syntax (Mermaid is the default)
 
+Фиксируй принятые решения. Веди журнал принятых решений в отдельном файле `feature-spec-adr.md`. Журнал должен объяснять причины принятых решений.
+
 ### Step 2 — Draft the document
 
 Use the template in `references/template.md`. Fill every section; mark sections that are genuinely not applicable with a one-line rationale rather than deleting them.
@@ -77,6 +79,8 @@ Communicate with the user in Russian and write the document in Russian unless th
 ## Style rules
 
 - Present tense throughout ("The AudioCapture module records…", not "will record")
+- Максимально переиспользуй существующие подходы и решения
+- Соблюдай принцип минимального вмешательства
 - No implementation language in section headers; pseudocode only inside code blocks
 - Every diagram must have a title comment (`%% Title`) on the first line
 - Keep the document under 600 lines; if it grows larger, split into per-module sub-documents and link from a top-level index
