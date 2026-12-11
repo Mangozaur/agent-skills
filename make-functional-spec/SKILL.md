@@ -52,6 +52,8 @@ Use the template in `references/template.md`. Fill every section; mark sections 
 - Message or event structures (field names + types)
 - REST / WebSocket / IPC protocol shapes
 - Do NOT include implementation bodies
+- Прежде чем вводить новые сущности, проверь наличие и возможность переиспользования уже существующих.
+- Предпочтительно переиспользовать существующий код и подходы, вместо создания новых.
 
 **Business logic section** — for rules that live inside a single module:
 - Numbered decision trees, state diagrams (`stateDiagram-v2`), or prose tables
@@ -64,7 +66,8 @@ One row per external service, OS API, database table, or config file touched.
 
 ### Step 3 — Review before writing to disk
 
-Present a one-paragraph summary of the design to the user. Highlight any assumptions made where the spec or source was ambiguous. Invite correction before writing the file.
+Present a one-paragraph summary of the design to the user. Highlight any assumptions made where the spec or source was ambiguous. 
+Invite correction before writing the file.
 
 ### Step 4 — Write the file
 
@@ -84,6 +87,8 @@ Communicate with the user in Russian and write the document in Russian unless th
 - No implementation language in section headers; pseudocode only inside code blocks
 - Every diagram must have a title comment (`%% Title`) on the first line
 - Keep the document under 600 lines; if it grows larger, split into per-module sub-documents and link from a top-level index
+- Называй условия, действия и результаты прямо. Используй термины из требований и глоссария проекта. Если для понятия нет принятого термина, опиши его обычными словами: кто выполняет действие, при каком условии и с каким результатом. Не вводи короткое название только ради краткости.
+- Впервые вводя в документ термин, который скрывает под собой что-то комплексное, всегда раскрой его значение для читателя.
 
 ## Additional resources
 
